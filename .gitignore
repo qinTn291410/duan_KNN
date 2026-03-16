@@ -1,10 +1,22 @@
-# Editors
-/.idea/*
-/.vscode/*
+# Các thư mục rác của hệ điều hành
+Thumbs.db
+Desktop.ini
+.DS_Store
 
-# Libraries
-/system/composer/vendor/*
-/node_modules/*
+# Thư mục phụ thuộc của PHP (Không nên push vì rất nặng, dùng composer install để tải lại)
+/vendor/
 
-# logs
-/system/logs/*
+# Các file cấu hình môi trường chứa thông tin nhạy cảm (mật khẩu DB, v.v.)
+.env
+.env.local
+
+# File log và cache
+*.log
+/storage/*.key
+/storage/framework/cache/
+/storage/framework/sessions/
+/storage/framework/views/
+
+# Thư mục của các IDE (VS Code, PHPStorm)
+.vscode/
+.idea/
